@@ -1,20 +1,20 @@
-name : Build mod on push 
+name: Build mod on push
 ​on: [push, pull_request]
 ​jobs:
 build:
 runs-on: ubuntu-latest
 steps:
 - uses: actions/checkout@v3
-​- name: Setup Java
+- name: Setup Java
 uses: actions/setup-java@v3
 with:
 java-version: '17'
 distribution: 'temurin'
-​- name: Grant execution permission
+- name: Grant execution permission
 run: chmod +x gradlew
-​- name: Build with Gradle
+- name: Build with Gradle
 run: ./gradlew build
-​- name: Upload Artifact
+- name: Upload Artifact
 uses: actions/upload-artifact@v3
 with:
 name: build-artifact
