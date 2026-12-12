@@ -1,4 +1,4 @@
-nemw:Build mod on push 
+name : Build mod on push 
 ​on: [push, pull_request]
 ​jobs:
 build:
